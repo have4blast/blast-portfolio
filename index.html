@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLAST - Neuroscience × AI Portfolio</title>
+  <meta name="description" content="BLAST - Student Engineer & Brain Science Researcher. Neuroscience × AI Portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ナビゲーションバー -->
+  <header>
+    <nav>
+      <a href="#hero" class="logo">BLAST</a>
+      <button class="menu-toggle" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero セクション -->
+    <section id="hero" class="fade-in">
+      <canvas id="particle-canvas"></canvas>
+      <div class="hero-content">
+        <h1>BLAST</h1>
+        <p class="typing-text">Neuroscience × AI — Decoding the Brain</p>
+        <p class="subtitle">Student Engineer &amp; Brain Science Researcher</p>
+        <a href="#projects" class="cta-button">View My Work</a>
+      </div>
+    </section>
+
+    <!-- About セクション -->
+    <section id="about" class="fade-in">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="profile-image"></div>
+        <p class="about-text">大学で脳科学を研究しながら、AIとプログラミングで脳の謎を解き明かすことに情熱を注いでいます。EEG（脳波）やMRIデータの解析を通じて、人間の認知メカニズムの理解を目指しています。</p>
+      </div>
+    </section>
+
+    <!-- Skills セクション -->
+    <section id="skills" class="fade-in">
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <span class="skill-icon">🐍</span>
+          <h3>Python</h3>
+          <div class="progress-bar">
+            <div class="progress-fill" data-level="90"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🧠</span>
+          <h3>TensorFlow/PyTorch</h3>
+          <div class="progress-bar">
+            <div class="progress-fill" data-level="85"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🔬</span>
+          <h3>MNE-Python</h3>
+          <div class="progress-bar">
+            <div class="progress-fill" data-level="80"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🧬</span>
+          <h3>FreeSurfer</h3>
+          <div class="progress-bar">
+            <div class="progress-fill" data-level="75"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">📊</span>
+          <h3>NumPy/SciPy</h3>
+          <div class="progress-bar">
+            <div class="progress-fill" data-level="88"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">⚡</span>
+          <h3>EEG解析</h3>
+          <div class="progress-bar">
+            <div class="progress-fill" data-level="85"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🏥</span>
+          <h3>MRI解析</h3>
+          <div class="progress-bar">
+            <div class="progress-fill" data-level="78"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects セクション -->
+    <section id="projects" class="fade-in">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-thumbnail"></div>
+          <h3>EEG-Based Emotion Recognition</h3>
+          <p>EEGデータからリアルタイムで感情状態を分類するAIモデル</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">MNE-Python</span>
+          </div>
+          <a href="#" class="project-link" aria-label="EEG-Based Emotion Recognition のGitHubリポジトリ">GitHub</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-thumbnail"></div>
+          <h3>Brain MRI Segmentation Tool</h3>
+          <p>FreeSurferとディープラーニングを組み合わせた脳MRI自動セグメンテーション</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">FreeSurfer</span>
+            <span class="tag">TensorFlow</span>
+          </div>
+          <a href="#" class="project-link" aria-label="Brain MRI Segmentation Tool のGitHubリポジトリ">GitHub</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-thumbnail"></div>
+          <h3>Neural Signal Decoder</h3>
+          <p>脳波信号からモーターイメージを解読するBCIシステム</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">SciPy</span>
+            <span class="tag">Real-time Processing</span>
+          </div>
+          <a href="#" class="project-link" aria-label="Neural Signal Decoder のGitHubリポジトリ">GitHub</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-thumbnail"></div>
+          <h3>Cognitive Load Analyzer</h3>
+          <p>マルチモーダルデータ（EEG+眼球運動）から認知負荷を推定</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+          <a href="#" class="project-link" aria-label="Cognitive Load Analyzer のGitHubリポジトリ">GitHub</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact セクション -->
+    <section id="contact" class="fade-in">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-message">研究やプロジェクトについて、お気軽にご連絡ください</p>
+      <div class="social-links">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Twitter/X">Twitter/X</a>
+        <a href="mailto:blast@example.com" aria-label="Email">Email</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 BLAST. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
